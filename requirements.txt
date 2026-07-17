@@ -1,7 +1,7 @@
 # ===== Web Framework =====
 fastapi==0.115.0
 uvicorn[standard]==0.30.6
-python-multipart==0.0.9
+python-multipart==0.0.31
 
 # ===== AI / LLM =====
 openai==1.51.0
