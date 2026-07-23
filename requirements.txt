@@ -16,7 +16,7 @@ pydantic-settings==2.5.2
 python-dotenv==1.0.1
 
 # ===== Frontend =====
-streamlit==1.39.0
+streamlit==1.54.0
 requests==2.32.3
 
 # ===== Logging & Observability =====
